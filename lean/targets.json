@@ -9,5 +9,37 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010324-C657-ThreeDimensionalUnitDistanceUpperBoundDavenportSchinzel",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f1bc4796e467744ccb328ffd900e315f92b4baa357cb6bb0fd5f3c81104bd61a",
+      "source": {
+        "revision": "96542dad693918a7e90aa9dbf51d1acdbf4efedf",
+        "path": "README.md",
+        "sha256": "a7e3f524d07092e87a289d7d476120e9576a819260faeac0847548c47b52fae3",
+        "authors": [
+          "Kenneth L. Clarkson",
+          "Herbert Edelsbrunner",
+          "Leonidas J. Guibas",
+          "Micha Sharir",
+          "Emo Welzl"
+        ],
+        "locator": "Section 6.5, Corollary 6.9 (Unit-Distance Theorem), printed p. 155, and the remark immediately following it",
+        "prior_credit": "Clarkson, Edelsbrunner, Guibas, Sharir and Welzl derive the bound from incidences between points and unit spheres."
+      },
+      "reading": {
+        "en": {
+          "statement": "As $n\\to\\infty$, $$ f_3(n)=O\\left(n^{3/2}\\left(\\frac{\\lambda_6(n)}{n}\\right)^{1/4}\\right).$$",
+          "title": "Three-dimensional unit-distance upper bound with a Davenport–Schinzel factor",
+          "value": "The explicit sequence factor determines the full asymptotic upper bound."
+        },
+        "zh": {
+          "statement": "当 $n\\to\\infty$ 时，$$ f_3(n)=O\\left(n^{3/2}\\left(\\frac{\\lambda_6(n)}{n}\\right)^{1/4}\\right)$$。",
+          "title": "带 Davenport–Schinzel 因子的三维单位距离上界",
+          "value": "显式的序列因子确定了完整的渐近上界。"
+        }
+      }
+    }
+  }
 }
